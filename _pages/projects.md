@@ -10,9 +10,9 @@ An overview of the research projects I've worked on at CMS, from my current PhD 
 
 ## Higgs-tau CP analysis
 
-*Imperial College London, 2023&ndash;present*
+*Imperial College London, 2023&ndash;2026*
 
-My PhD project is an analysis of the CP structure of the Yukawa coupling between the Higgs boson and tau leptons at the Compact Muon Solenoid (CMS) experiment, supported by the Schr&ouml;dinger Scholarship. This work is ongoing &mdash; a fuller description, along with results and publications, will be added here as the analysis progresses.
+My PhD project is an analysis of the CP structure of the Yukawa coupling between the Higgs boson and tau leptons at the Compact Muon Solenoid (CMS) experiment, supported by the Schr&ouml;dinger Scholarship. I was the main analyser and contact person for this measurement, which is published in [JHEP 10 (2026) 084](https://doi.org/10.1007/JHEP10(2026)084) and which I first presented in a plenary talk at Moriond QCD. A fuller description will be added here in the future.
 
 ## Tau Identification (DeepTau)
 

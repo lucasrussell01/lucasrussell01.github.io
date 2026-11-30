@@ -25,15 +25,15 @@ In the future, this website will include descriptions of some of my work on CMS,
 
 ## Education
 
-* **PhD in Particle Physics**, Imperial College London (2023&ndash;Feb. 2027)
-  * Exploring fundamental physics interactions through spin correlations in tau lepton pairs.
-  * Supported by the Schr&ouml;dinger Scholarship.
+* **PhD in Particle Physics**, *Imperial College London* (2023&ndash;Feb. 2027)
+  * PhD Thesis: "Exploring fundamental physics interactions through spin correlations in tau lepton pairs".
+  * Supported by the Schrödinger PhD Scholarship.
 
-* **Master in Physics (MSci)**, Imperial College London (2019-2023)
-  * First Class Honours, average of 79.5% (top 5% of the cohort).
-  * Master's Thesis:  Identification of Hadronic Tau Lepton Decays with Domain Adaptation using Adversarial Machine Learning Techniques at CMS.
-  * Year abroad at Ecole Polytechnique F&eacute;d&eacute;rale de Lausanne, Switzerland.
-  * Dean's List (Year 4), Dean's List (Year 3), Ken Allen Prize for Academic Excellence.
+* **Master in Physics (MSci)**, *Imperial College London* (2019&ndash;2023)
+  * Master's Thesis: "Identification of hadronic tau lepton decays with domain adaptation using adversarial machine learning techniques at CMS" (awarded 90%).
+  * First Class Honours, top 5% of the cohort (average of 79.5%).
+  * Exchange year at École Polytechnique Fédérale de Lausanne (2021&ndash;2022).
+  * Dean's List (Years 3 and 4), Ken Allen Prize for academic excellence.
 
-* **French Baccalaureate**, Lyc&eacute;e Francais Charles de Gaulle (2012-2019)
-  * Scientific stream, Mention Tr&egrave;s Bien (20.11/20 overall).
+* **French Baccalauréat**, *Lycée Français Charles de Gaulle, London* (2019)
+  * Scientific section, Mention Très Bien (highest honours), average of 20.11/20.
